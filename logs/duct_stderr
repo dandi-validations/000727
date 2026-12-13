@@ -1,0 +1,51 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:46:50,030 [    INFO] Validating 18 files
+2026-12-13 03:47:00,131 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:00,172 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:00,369 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:00,446 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:01,077 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:01,202 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:01,226 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:01,410 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:47:01,941 [    INFO] [1/18] sub-fly-087/sub-fly-087_ses-20200228161226_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:01,994 [    INFO] [2/18] sub-fly-098/sub-fly-098_ses-20200627130208_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:02,038 [    INFO] [3/18] sub-fly-105/sub-fly-105_ses-20200704142706_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:02,057 [    INFO] [4/18] sub-fly-087/sub-fly-087_ses-20200228161226_behavior+image+ophys/715320fc-831c-4218-a723-32ca9e147cb2_external_file_0.avi: OK
+2026-12-13 03:47:02,123 [    INFO] [5/18] sub-fly-105/sub-fly-105_ses-20200704142706_behavior+image+ophys/fcc255da-02e5-448f-b491-123282813f0b_external_file_0.avi: OK
+2026-12-13 03:47:02,379 [    INFO] [6/18] sub-fly-101/sub-fly-101_ses-20200702100612_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:02,440 [    INFO] [7/18] sub-fly-101/sub-fly-101_ses-20200702100612_behavior+image+ophys/28ff4aa7-25cb-4439-9825-f4087dd31fd6_external_file_0.avi: OK
+2026-12-13 03:47:02,508 [    INFO] [8/18] sub-fly-098/sub-fly-098_ses-20200627130208_behavior+image+ophys/0fd93d4a-c7d9-4157-99aa-973815d2a707_external_file_0.avi: OK
+2026-12-13 03:47:02,951 [    INFO] [9/18] sub-fly-100/sub-fly-100_ses-20200702083849_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:03,030 [    INFO] [10/18] sub-fly-089/sub-fly-089_ses-20200618081653_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:03,068 [    INFO] [11/18] sub-fly-100/sub-fly-100_ses-20200702083849_behavior+image+ophys/3b40b188-a623-47f6-a5a3-e1d53b46e62a_external_file_0.avi: OK
+2026-12-13 03:47:03,109 [    INFO] [12/18] sub-fly-099/sub-fly-099_ses-20200627142647_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:03,126 [    INFO] [13/18] sub-fly-097/sub-fly-097_ses-20200627113329_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:03,169 [    INFO] [14/18] sub-fly-099/sub-fly-099_ses-20200627142647_behavior+image+ophys/03a93cbc-f437-4686-b728-e4c231b35634_external_file_0.avi: OK
+2026-12-13 03:47:03,234 [    INFO] [15/18] sub-fly-089/sub-fly-089_ses-20200618081653_behavior+image+ophys/5c033c49-ed7c-49c1-841a-10cc13faf1d0_external_file_0.avi: OK
+2026-12-13 03:47:03,298 [    INFO] [16/18] sub-fly-097/sub-fly-097_ses-20200627113329_behavior+image+ophys/2226474c-b04b-4bf0-8e32-b89ba3ee9587_external_file_0.avi: OK
+2026-12-13 03:47:06,800 [    INFO] [17/18] sub-fly-094/sub-fly-094_ses-20200620122048_behavior+image+ophys.nwb: 3 issues
+2026-12-13 03:47:06,864 [    INFO] [18/18] sub-fly-094/sub-fly-094_ses-20200620122048_behavior+image+ophys/a8173d1b-03df-4580-b6d3-9499604280c3_external_file_0.avi: OK
+2026-12-13 03:47:08,284 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 45
+By severity:
+  ERROR: 9
+  WARNING: 18
+  INFO: 18
+By validator:
+  nwbinspector: 27
+  dandi: 18
+By standard:
+  N/A: 27
+  DANDI-LAYOUT: 18
+2026-12-13 03:47:08,285 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.46.48Z-3874.log
+2026-12-13 03:47:08,943 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.47.08Z-8096.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
